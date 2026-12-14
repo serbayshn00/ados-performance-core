@@ -1,0 +1,749 @@
+{
+  "description": "Synthetic focus-aware session with one Alt-Tab window and one active-gameplay spike.",
+  "session_start_unix": 1700000000.0,
+  "frames": [
+    {
+      "frame_index": 0,
+      "t_offset_sec": 0.0,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 1,
+      "t_offset_sec": 0.00833,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 2,
+      "t_offset_sec": 0.01666,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 3,
+      "t_offset_sec": 0.02499,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 4,
+      "t_offset_sec": 0.03332,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 5,
+      "t_offset_sec": 0.04165,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 6,
+      "t_offset_sec": 0.04998,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 7,
+      "t_offset_sec": 0.05831,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 8,
+      "t_offset_sec": 0.06664,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 9,
+      "t_offset_sec": 0.07497,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 10,
+      "t_offset_sec": 0.0833,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 11,
+      "t_offset_sec": 0.09163,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 12,
+      "t_offset_sec": 0.09996,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 13,
+      "t_offset_sec": 0.10829,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 14,
+      "t_offset_sec": 0.11662,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 15,
+      "t_offset_sec": 0.12495,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 16,
+      "t_offset_sec": 0.13328,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 17,
+      "t_offset_sec": 0.14161,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 18,
+      "t_offset_sec": 0.14994,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 19,
+      "t_offset_sec": 0.15827,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 20,
+      "t_offset_sec": 0.1666,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 21,
+      "t_offset_sec": 0.17493,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 22,
+      "t_offset_sec": 0.18326,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 23,
+      "t_offset_sec": 0.19159,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 24,
+      "t_offset_sec": 0.19992,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 25,
+      "t_offset_sec": 0.20825,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 26,
+      "t_offset_sec": 0.21658,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 27,
+      "t_offset_sec": 0.22491,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 28,
+      "t_offset_sec": 0.23324,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 29,
+      "t_offset_sec": 0.24157,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 30,
+      "t_offset_sec": 0.2499,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 31,
+      "t_offset_sec": 0.25823,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 32,
+      "t_offset_sec": 0.26656,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 33,
+      "t_offset_sec": 0.27489,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 34,
+      "t_offset_sec": 0.28322,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 35,
+      "t_offset_sec": 0.29155,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 36,
+      "t_offset_sec": 0.29988,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 37,
+      "t_offset_sec": 0.30821,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 38,
+      "t_offset_sec": 0.31654,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 39,
+      "t_offset_sec": 0.32487,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 40,
+      "t_offset_sec": 0.3332,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 41,
+      "t_offset_sec": 0.3665,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 42,
+      "t_offset_sec": 0.3998,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 43,
+      "t_offset_sec": 0.4331,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 44,
+      "t_offset_sec": 0.4664,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 45,
+      "t_offset_sec": 0.4997,
+      "frametime_ms": 66.7,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 46,
+      "t_offset_sec": 0.5664,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 47,
+      "t_offset_sec": 0.5997,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 48,
+      "t_offset_sec": 0.633,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 49,
+      "t_offset_sec": 0.6663,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 50,
+      "t_offset_sec": 0.6996,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 51,
+      "t_offset_sec": 0.7329,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 52,
+      "t_offset_sec": 0.7662,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 53,
+      "t_offset_sec": 0.7995,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 54,
+      "t_offset_sec": 0.8328,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 55,
+      "t_offset_sec": 0.8661,
+      "frametime_ms": 33.3,
+      "present_mode": "Composed: Flip"
+    },
+    {
+      "frame_index": 56,
+      "t_offset_sec": 0.8994,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 57,
+      "t_offset_sec": 0.90773,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 58,
+      "t_offset_sec": 0.91606,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 59,
+      "t_offset_sec": 0.92439,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 60,
+      "t_offset_sec": 0.93272,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 61,
+      "t_offset_sec": 0.94105,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 62,
+      "t_offset_sec": 0.94938,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 63,
+      "t_offset_sec": 0.95771,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 64,
+      "t_offset_sec": 0.96604,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 65,
+      "t_offset_sec": 0.97437,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 66,
+      "t_offset_sec": 0.9827,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 67,
+      "t_offset_sec": 0.99103,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 68,
+      "t_offset_sec": 0.99936,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 69,
+      "t_offset_sec": 1.00769,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 70,
+      "t_offset_sec": 1.01602,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 71,
+      "t_offset_sec": 1.02435,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 72,
+      "t_offset_sec": 1.03268,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 73,
+      "t_offset_sec": 1.04101,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 74,
+      "t_offset_sec": 1.04934,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 75,
+      "t_offset_sec": 1.05767,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 76,
+      "t_offset_sec": 1.066,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 77,
+      "t_offset_sec": 1.07433,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 78,
+      "t_offset_sec": 1.08266,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 79,
+      "t_offset_sec": 1.09099,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 80,
+      "t_offset_sec": 1.09932,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 81,
+      "t_offset_sec": 1.10765,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 82,
+      "t_offset_sec": 1.11598,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 83,
+      "t_offset_sec": 1.12431,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 84,
+      "t_offset_sec": 1.13264,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 85,
+      "t_offset_sec": 1.14097,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 86,
+      "t_offset_sec": 1.1493,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 87,
+      "t_offset_sec": 1.15763,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 88,
+      "t_offset_sec": 1.16596,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 89,
+      "t_offset_sec": 1.17429,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 90,
+      "t_offset_sec": 1.18262,
+      "frametime_ms": 72.5,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 91,
+      "t_offset_sec": 1.25512,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 92,
+      "t_offset_sec": 1.26345,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 93,
+      "t_offset_sec": 1.27178,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 94,
+      "t_offset_sec": 1.28011,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 95,
+      "t_offset_sec": 1.28844,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 96,
+      "t_offset_sec": 1.29677,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 97,
+      "t_offset_sec": 1.3051,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 98,
+      "t_offset_sec": 1.31343,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 99,
+      "t_offset_sec": 1.32176,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 100,
+      "t_offset_sec": 1.33009,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 101,
+      "t_offset_sec": 1.33842,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 102,
+      "t_offset_sec": 1.34675,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 103,
+      "t_offset_sec": 1.35508,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 104,
+      "t_offset_sec": 1.36341,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 105,
+      "t_offset_sec": 1.37174,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 106,
+      "t_offset_sec": 1.38007,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 107,
+      "t_offset_sec": 1.3884,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 108,
+      "t_offset_sec": 1.39673,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 109,
+      "t_offset_sec": 1.40506,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 110,
+      "t_offset_sec": 1.41339,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 111,
+      "t_offset_sec": 1.42172,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 112,
+      "t_offset_sec": 1.43005,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 113,
+      "t_offset_sec": 1.43838,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 114,
+      "t_offset_sec": 1.44671,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 115,
+      "t_offset_sec": 1.45504,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 116,
+      "t_offset_sec": 1.46337,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 117,
+      "t_offset_sec": 1.4717,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 118,
+      "t_offset_sec": 1.48003,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    },
+    {
+      "frame_index": 119,
+      "t_offset_sec": 1.48836,
+      "frametime_ms": 8.33,
+      "present_mode": "Hardware: Independent Flip"
+    }
+  ],
+  "focus_events": [
+    {
+      "event_type": "ACTIVE_GAMEPLAY",
+      "ts_unix": 1700000000.0,
+      "is_target_foreground": true,
+      "minimized": false,
+      "foreground_exe": "synthetic_game.exe"
+    },
+    {
+      "event_type": "FOCUS_LOST",
+      "ts_unix": 1700000000.32987,
+      "is_target_foreground": false,
+      "minimized": false,
+      "foreground_exe": "browser.exe"
+    },
+    {
+      "event_type": "FOCUS_RESTORED",
+      "ts_unix": 1700000000.8944,
+      "is_target_foreground": true,
+      "minimized": false,
+      "foreground_exe": "synthetic_game.exe"
+    }
+  ]
+}
